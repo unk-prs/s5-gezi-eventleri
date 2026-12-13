@@ -1,26 +1,26 @@
 {
   "stats": {
-    "expected": 9,
-    "unexpected": 3,
+    "expected": 12,
+    "unexpected": 0,
     "skipped": 0,
     "flaky": 0,
-    "duration": 2879
+    "duration": 1675
   },
   "tests": [
     {
       "title": "img hover edildiğinde grayscale class eklenmeli",
       "status": "passed",
-      "duration": 644
+      "duration": 739
     },
     {
       "title": "img mouseleave olunca grayscale class silinmeli",
       "status": "passed",
-      "duration": 137
+      "duration": 135
     },
     {
       "title": "1 tuşuna basıldığında body class theme1 olmalı",
       "status": "passed",
-      "duration": 75
+      "duration": 72
     },
     {
       "title": "2 tuşuna basıldığında body class theme2 olmalı",
@@ -30,42 +30,42 @@
     {
       "title": "3 tuşuna basıldığında body class theme3 olmalı",
       "status": "passed",
-      "duration": 70
+      "duration": 74
     },
     {
       "title": "Escape tuşuna basıldığında tüm theme classları kaldırılmalı",
       "status": "passed",
-      "duration": 75
+      "duration": 73
     },
     {
       "title": "Inputa yazılan metin büyük harfe dönüşmeli",
       "status": "passed",
-      "duration": 74
+      "duration": 73
     },
     {
       "title": "5 karakterden küçükken buton disabled olmalı",
       "status": "passed",
-      "duration": 70
+      "duration": 71
     },
     {
       "title": "5 karakter ve üzeri yazıldığında buton enabled olmalı",
       "status": "passed",
-      "duration": 77
+      "duration": 74
     },
     {
       "title": "Submit edildiğinde paragraf güncellenmeli",
-      "status": "failed",
-      "duration": 198
+      "status": "passed",
+      "duration": 100
     },
     {
       "title": "Submit sonrası input alanı sıfırlanmalı",
-      "status": "failed",
-      "duration": 695
+      "status": "passed",
+      "duration": 97
     },
     {
       "title": "Submit sonrası buton disabled olmalı",
-      "status": "failed",
-      "duration": 693
+      "status": "passed",
+      "duration": 96
     }
   ]
 }

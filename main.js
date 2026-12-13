@@ -40,10 +40,10 @@ CHALLENGE 3:
 - Aksi halde (5 veya daha az karakter) buton "disabled" olmalı
 */
 const input = document.querySelector("#full_name");
-const button = document.querySelector("button");
+const button = document.querySelector(".column-card button");
 input.addEventListener("input", () => {
   input.value = input.value.toLocaleUpperCase("tr-TR");
-  button.disabled = input.value.length <= 5;
+  button.disabled = input.value.trim(" ").length <= 5;
 });
 
 /*
@@ -54,3 +54,9 @@ Form submit edildiğinde (Kaydet butonuna basıldığında):
 - Input alanını temizleyin
 - <button> tekrar disabled hale gelsin
 */
+const result = document.querySelector("#submitResult");
+button.addEventListener("click", (event) => {
+  result.textContent = `${input.value} başarı ile kaydedildi.`;
+  input.value = "";
+  button.disabled = true;
+});
