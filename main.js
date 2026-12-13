@@ -21,7 +21,17 @@ Sayfa aktifken (herhangi bir yere tıklandığında), klavye dinlemeye başlası
 - "Escape" (Esc) tuşuna basılırsa body'deki tüm bu class'lar kaldırılsın
 NOT: Klavye eventlerini document yerine **window** nesnesine ekleyin.
 */
-
+const temalar = ["theme1", "theme2", "theme3"];
+window.addEventListener("keydown", (event) => {
+  if (event.key === "Escape") {
+    document.body.classList.remove(...temalar);
+    return;
+  }
+  if (["1", "2", "3"].includes(event.key)) {
+    document.body.classList.remove(...temalar);
+    document.body.classList.add(`theme${event.key}`);
+  }
+});
 /*
 CHALLENGE 3:
 <input id="full_name"> alanına yazı yazıldıkça:

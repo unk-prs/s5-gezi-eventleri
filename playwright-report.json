@@ -1,71 +1,71 @@
 {
   "stats": {
-    "expected": 0,
-    "unexpected": 11,
+    "expected": 6,
+    "unexpected": 6,
     "skipped": 0,
     "flaky": 0,
-    "duration": 9368
+    "duration": 4541
   },
   "tests": [
     {
       "title": "img hover edildiğinde grayscale class eklenmeli",
-      "status": "failed",
-      "duration": 939
+      "status": "passed",
+      "duration": 603
     },
     {
       "title": "img mouseleave olunca grayscale class silinmeli",
-      "status": "failed",
-      "duration": 695
+      "status": "passed",
+      "duration": 139
     },
     {
       "title": "1 tuşuna basıldığında body class theme1 olmalı",
-      "status": "failed",
-      "duration": 652
+      "status": "passed",
+      "duration": 76
     },
     {
       "title": "2 tuşuna basıldığında body class theme2 olmalı",
-      "status": "failed",
-      "duration": 638
+      "status": "passed",
+      "duration": 77
     },
     {
       "title": "3 tuşuna basıldığında body class theme3 olmalı",
-      "status": "failed",
-      "duration": 632
+      "status": "passed",
+      "duration": 71
     },
     {
       "title": "Escape tuşuna basıldığında tüm theme classları kaldırılmalı",
-      "status": "failed",
-      "duration": 560
+      "status": "passed",
+      "duration": 78
     },
     {
       "title": "Inputa yazılan metin büyük harfe dönüşmeli",
       "status": "failed",
-      "duration": 555
+      "duration": 72
     },
     {
       "title": "5 karakterden küçükken buton disabled olmalı",
       "status": "failed",
-      "duration": 658
+      "duration": 668
     },
     {
       "title": "5 karakter ve üzeri yazıldığında buton enabled olmalı",
       "status": "failed",
-      "duration": 651
+      "duration": 664
     },
     {
       "title": "Submit edildiğinde paragraf güncellenmeli",
       "status": "failed",
-      "duration": 703
+      "duration": 705
     },
     {
       "title": "Submit sonrası input alanı sıfırlanmalı",
-      "status": "timedOut",
-      "duration": 2002
+      "status": "failed",
+      "duration": 691
     },
     {
       "title": "Submit sonrası buton disabled olmalı",
       "status": "failed",
-      "duration": 684
+      "duration": 698
     }
   ]
 }
