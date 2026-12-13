@@ -39,6 +39,12 @@ CHALLENGE 3:
 - Metin 5 karakterden UZUNSA <button> elementini "enabled" yapın
 - Aksi halde (5 veya daha az karakter) buton "disabled" olmalı
 */
+const input = document.querySelector("#full_name");
+const button = document.querySelector("button");
+input.addEventListener("input", () => {
+  input.value = input.value.toLocaleUpperCase("tr-TR");
+  button.disabled = input.value.length <= 5;
+});
 
 /*
 CHALLENGE 4:

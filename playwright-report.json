@@ -1,71 +1,71 @@
 {
   "stats": {
-    "expected": 6,
-    "unexpected": 6,
+    "expected": 9,
+    "unexpected": 3,
     "skipped": 0,
     "flaky": 0,
-    "duration": 4541
+    "duration": 2879
   },
   "tests": [
     {
       "title": "img hover edildiğinde grayscale class eklenmeli",
       "status": "passed",
-      "duration": 603
+      "duration": 644
     },
     {
       "title": "img mouseleave olunca grayscale class silinmeli",
       "status": "passed",
-      "duration": 139
+      "duration": 137
     },
     {
       "title": "1 tuşuna basıldığında body class theme1 olmalı",
       "status": "passed",
-      "duration": 76
+      "duration": 75
     },
     {
       "title": "2 tuşuna basıldığında body class theme2 olmalı",
       "status": "passed",
-      "duration": 77
+      "duration": 72
     },
     {
       "title": "3 tuşuna basıldığında body class theme3 olmalı",
       "status": "passed",
-      "duration": 71
+      "duration": 70
     },
     {
       "title": "Escape tuşuna basıldığında tüm theme classları kaldırılmalı",
       "status": "passed",
-      "duration": 78
+      "duration": 75
     },
     {
       "title": "Inputa yazılan metin büyük harfe dönüşmeli",
-      "status": "failed",
-      "duration": 72
+      "status": "passed",
+      "duration": 74
     },
     {
       "title": "5 karakterden küçükken buton disabled olmalı",
-      "status": "failed",
-      "duration": 668
+      "status": "passed",
+      "duration": 70
     },
     {
       "title": "5 karakter ve üzeri yazıldığında buton enabled olmalı",
-      "status": "failed",
-      "duration": 664
+      "status": "passed",
+      "duration": 77
     },
     {
       "title": "Submit edildiğinde paragraf güncellenmeli",
       "status": "failed",
-      "duration": 705
+      "duration": 198
     },
     {
       "title": "Submit sonrası input alanı sıfırlanmalı",
       "status": "failed",
-      "duration": 691
+      "duration": 695
     },
     {
       "title": "Submit sonrası buton disabled olmalı",
       "status": "failed",
-      "duration": 698
+      "duration": 693
     }
   ]
 }
